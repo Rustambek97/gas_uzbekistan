@@ -134,6 +134,7 @@ STORAGES = {
 
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
+SERVE_MEDIA_FILES = env_bool("SERVE_MEDIA_FILES", True)
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
