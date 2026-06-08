@@ -60,6 +60,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const closestPrices = document.querySelector('.overlay-prices');
     const closeOverlayBtn = document.getElementById('closeOverlayBtn');
     const openOverlayBtn = document.getElementById('openOverlayBtn');
+    const routeBtn = document.getElementById('routeBtn');
 
     const pills = document.querySelectorAll('.pill');
     const overlayFallbackImage = "url('data:image/svg+xml;charset=UTF-8,%3csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"%239ca3af\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3e%3cpath d=\"M3 2v6h18V2H3zm13 14h-8v6h8v-6zm-7-2v2h6v-2h-6z\"%3e%3c/path%3e%3c/svg%3e')";
@@ -119,6 +120,15 @@ document.addEventListener('DOMContentLoaded', () => {
             params.set('origin', `${startLat},${startLng}`);
         }
         window.open(`https://www.google.com/maps/dir/?${params.toString()}`, '_blank', 'noopener');
+    };
+
+    const openRouteToStation = async (station) => {
+        try {
+            const { lat: startLat, lng: startLng } = await getUserLocation();
+            openGoogleMapsRoute(station.lat, station.lng, startLat, startLng);
+        } catch (err) {
+            openGoogleMapsRoute(station.lat, station.lng);
+        }
     };
 
     const setUserMarker = (lat, lng) => {
@@ -347,12 +357,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const marker = L.marker([station.lat, station.lng], { icon: stationIcon }).addTo(map);
 
-            marker.on('click', () => {
+            marker.on('click', async () => {
                 map.flyTo([station.lat, station.lng], 15);
                 showClosestCard(station);
                 card.scrollIntoView({ behavior: 'smooth', block: 'center' });
                 document.querySelectorAll('.station-card').forEach(c => c.classList.remove('closest'));
                 card.classList.add('closest');
+                await openRouteToStation(station);
             });
 
             currentMarkers.push(marker);
@@ -398,6 +409,13 @@ document.addEventListener('DOMContentLoaded', () => {
             openOverlayBtn.hidden = false;
         }
     });
+
+    if (routeBtn) {
+        routeBtn.addEventListener('click', async () => {
+            if (!lastSelectedStation) return;
+            await openRouteToStation(lastSelectedStation);
+        });
+    }
 
     openOverlayBtn.addEventListener('click', () => {
         if (!lastSelectedStation) return;
