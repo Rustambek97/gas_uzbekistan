@@ -1,0 +1,418 @@
+[
+{
+  "model": "stations.fueltype",
+  "pk": 1,
+  "fields": {
+    "name": "PETROL AI-80"
+  }
+},
+{
+  "model": "stations.fueltype",
+  "pk": 2,
+  "fields": {
+    "name": "PETROL AI-92"
+  }
+},
+{
+  "model": "stations.fueltype",
+  "pk": 3,
+  "fields": {
+    "name": "PETROL AI-95"
+  }
+},
+{
+  "model": "stations.fueltype",
+  "pk": 4,
+  "fields": {
+    "name": "PETROL AI-98"
+  }
+},
+{
+  "model": "stations.fueltype",
+  "pk": 5,
+  "fields": {
+    "name": "DIESEL"
+  }
+},
+{
+  "model": "stations.fueltype",
+  "pk": 6,
+  "fields": {
+    "name": "CNG"
+  }
+},
+{
+  "model": "stations.fueltype",
+  "pk": 7,
+  "fields": {
+    "name": "LPG"
+  }
+},
+{
+  "model": "stations.fueltype",
+  "pk": 8,
+  "fields": {
+    "name": "AI-91"
+  }
+},
+{
+  "model": "stations.fueltype",
+  "pk": 9,
+  "fields": {
+    "name": "AI-98"
+  }
+},
+{
+  "model": "stations.fueltype",
+  "pk": 10,
+  "fields": {
+    "name": "AI-80"
+  }
+},
+{
+  "model": "stations.station",
+  "pk": 8,
+  "fields": {
+    "name": "Lukoil - Amir Temur Ave",
+    "rating": 4.8,
+    "address": "123 Amir Temur Ave",
+    "city": "Tashkent",
+    "region": "Tashkent",
+    "longitude": 41.34,
+    "latitude": 69.28,
+    "description": null,
+    "open_time": "24/7",
+    "image": "",
+    "image_url": null,
+    "has_wifi": false,
+    "has_coffee": false,
+    "has_fast_food": false,
+    "has_shop": false,
+    "is_open_now": true,
+    "fuels": [
+      3,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "stations.station",
+  "pk": 9,
+  "fields": {
+    "name": "UNG Petrol Station",
+    "rating": 4.2,
+    "address": "67 Buyuk Ipak Yo'li",
+    "city": "Tashkent",
+    "region": "Tashkent",
+    "longitude": 41.32,
+    "latitude": 69.3,
+    "description": null,
+    "open_time": "08:00 - 23:00",
+    "image": "",
+    "image_url": null,
+    "has_wifi": false,
+    "has_coffee": false,
+    "has_fast_food": false,
+    "has_shop": false,
+    "is_open_now": true,
+    "fuels": [
+      1,
+      2
+    ]
+  }
+},
+{
+  "model": "stations.station",
+  "pk": 10,
+  "fields": {
+    "name": "Jizzakh Petroleum",
+    "rating": 4.5,
+    "address": "Samarkand Road",
+    "city": "Navoi",
+    "region": "Navoi",
+    "longitude": 40.1,
+    "latitude": 65.37,
+    "description": null,
+    "open_time": "06:00 - 00:00",
+    "image": "",
+    "image_url": null,
+    "has_wifi": false,
+    "has_coffee": false,
+    "has_fast_food": false,
+    "has_shop": false,
+    "is_open_now": true,
+    "fuels": [
+      4,
+      7
+    ]
+  }
+},
+{
+  "model": "stations.station",
+  "pk": 11,
+  "fields": {
+    "name": "Mustaqillik Station",
+    "rating": 3.9,
+    "address": "Kukcha Darvoza",
+    "city": "Tashkent",
+    "region": "Tashkent",
+    "longitude": 41.31,
+    "latitude": 69.22,
+    "description": null,
+    "open_time": "09:00 - 18:00",
+    "image": "",
+    "image_url": null,
+    "has_wifi": false,
+    "has_coffee": false,
+    "has_fast_food": false,
+    "has_shop": false,
+    "is_open_now": false,
+    "fuels": [
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "stations.station",
+  "pk": 12,
+  "fields": {
+    "name": "Bukhara Gas Hub",
+    "rating": 4.7,
+    "address": "B. Naqshbandi St",
+    "city": "Bukhara",
+    "region": "Bukhara",
+    "longitude": 39.77,
+    "latitude": 64.42,
+    "description": null,
+    "open_time": "24/7",
+    "image": "",
+    "image_url": null,
+    "has_wifi": false,
+    "has_coffee": false,
+    "has_fast_food": false,
+    "has_shop": false,
+    "is_open_now": true,
+    "fuels": [
+      3,
+      7
+    ]
+  }
+},
+{
+  "model": "stations.station",
+  "pk": 13,
+  "fields": {
+    "name": "Samarqand Eco-Fuel",
+    "rating": 4.6,
+    "address": "Registan Square Route",
+    "city": "Samarkand",
+    "region": "Samarkand",
+    "longitude": 39.65,
+    "latitude": 66.97,
+    "description": null,
+    "open_time": "24/7",
+    "image": "",
+    "image_url": null,
+    "has_wifi": false,
+    "has_coffee": false,
+    "has_fast_food": false,
+    "has_shop": false,
+    "is_open_now": true,
+    "fuels": [
+      2,
+      6
+    ]
+  }
+},
+{
+  "model": "stations.station",
+  "pk": 14,
+  "fields": {
+    "name": "BEKO",
+    "rating": 7.2,
+    "address": "Gilamchi",
+    "city": "Khiva",
+    "region": "Хоразм",
+    "longitude": 60.60311,
+    "latitude": 41.53701,
+    "description": "ndbcmdscbdsnm c e kerv",
+    "open_time": "24/7",
+    "image": "stations/photo_2026-03-04_00-48-53_WlnpNUl.jpg",
+    "image_url": null,
+    "has_wifi": false,
+    "has_coffee": false,
+    "has_fast_food": false,
+    "has_shop": false,
+    "is_open_now": true,
+    "fuels": [
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+},
+{
+  "model": "stations.station",
+  "pk": 15,
+  "fields": {
+    "name": "Astoria Oil",
+    "rating": 3.9,
+    "address": "Dom 40, Ташкент, ул Обихает, Masson Street 11, 100209, Tashkent, Узбекистан",
+    "city": "Tashkent",
+    "region": "Tashkent",
+    "longitude": 69.090786,
+    "latitude": 41.2197921,
+    "description": "zor",
+    "open_time": "24/7",
+    "image": "stations/Gemini_Generated_Image_lx3dt8lx3dt8lx3d-removebg-preview.png",
+    "image_url": null,
+    "has_wifi": false,
+    "has_coffee": false,
+    "has_fast_food": false,
+    "has_shop": false,
+    "is_open_now": true,
+    "fuels": [
+      1,
+      3,
+      4,
+      6,
+      9
+    ]
+  }
+},
+{
+  "model": "stations.station",
+  "pk": 16,
+  "fields": {
+    "name": "АЗС",
+    "rating": 4.2,
+    "address": "7527+W4C, Tashkent, Узбекистан",
+    "city": "Tashkent",
+    "region": "Tashkent",
+    "longitude": 412197921.0,
+    "latitude": 69.090786,
+    "description": "asfdghmj,k.l;",
+    "open_time": "24/7",
+    "image": "stations/Copilot_20260311_202513.png",
+    "image_url": null,
+    "has_wifi": false,
+    "has_coffee": false,
+    "has_fast_food": false,
+    "has_shop": false,
+    "is_open_now": true,
+    "fuels": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      9
+    ]
+  }
+},
+{
+  "model": "stations.station",
+  "pk": 17,
+  "fields": {
+    "name": "PETROL",
+    "rating": 4.0,
+    "address": "76FF+HQJ, Tashkent, Узбекистан",
+    "city": "Tashkent",
+    "region": "Tashkent",
+    "longitude": 69.090786,
+    "latitude": 41.2197921,
+    "description": "dwefrthjkl/",
+    "open_time": "24/7",
+    "image": "stations/Gemini_Generated_Image_lx3dt8lx3dt8lx3d-removebg-preview_g2fBJLX.png",
+    "image_url": null,
+    "has_wifi": false,
+    "has_coffee": false,
+    "has_fast_food": false,
+    "has_shop": false,
+    "is_open_now": true,
+    "fuels": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  }
+},
+{
+  "model": "stations.station",
+  "pk": 18,
+  "fields": {
+    "name": "Petrol 2",
+    "rating": 5.0,
+    "address": "Gilamchi",
+    "city": "Khiva",
+    "region": "Хоразм",
+    "longitude": 41.2197921,
+    "latitude": 69.090786,
+    "description": "sqDWAFESGRHTK,J.L",
+    "open_time": "24/7",
+    "image": "stations/cv.png",
+    "image_url": null,
+    "has_wifi": false,
+    "has_coffee": false,
+    "has_fast_food": false,
+    "has_shop": false,
+    "is_open_now": true,
+    "fuels": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  }
+},
+{
+  "model": "stations.station",
+  "pk": 19,
+  "fields": {
+    "name": "Petrol 2",
+    "rating": 5.0,
+    "address": "Gilamchi",
+    "city": "Khiva",
+    "region": "Хоразм",
+    "longitude": 41.2197921,
+    "latitude": 69.090786,
+    "description": "sqDWAFESGRHTK,J.L",
+    "open_time": "24/7",
+    "image": "stations/cv_tCJIgyC.png",
+    "image_url": null,
+    "has_wifi": false,
+    "has_coffee": false,
+    "has_fast_food": false,
+    "has_shop": false,
+    "is_open_now": true,
+    "fuels": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  }
+}
+]

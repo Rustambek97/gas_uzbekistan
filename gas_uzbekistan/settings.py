@@ -1,11 +1,14 @@
 import os
 from pathlib import Path
 
-import dj_database_url
-from dotenv import load_dotenv
+try:
+    from dotenv import load_dotenv
+except ImportError:
+    load_dotenv = None
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-load_dotenv(BASE_DIR / ".env")
+if load_dotenv:
+    load_dotenv(BASE_DIR / ".env")
 
 
 def env_bool(name: str, default: bool = False) -> bool:
@@ -72,6 +75,8 @@ WSGI_APPLICATION = 'gas_uzbekistan.wsgi.application'
 
 DATABASE_URL = os.getenv("DATABASE_URL")
 if DATABASE_URL:
+    import dj_database_url
+
     DATABASES = {
         "default": dj_database_url.parse(
             DATABASE_URL,
